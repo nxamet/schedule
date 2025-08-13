@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>年間予定</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+        nav { background: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        section { padding: 40px; border-bottom: 1px solid #ccc; }
+        h2 { color: #333; }
+        form { max-width: 400px; margin: 20px auto; display: flex; flex-direction: column; }
+        label { margin-top: 10px; }
+        input, textarea { padding: 8px; margin-top: 5px; }
+        button { margin-top: 15px; padding: 10px; background: #333; color: white; border: none; cursor: pointer; }
+        button:hover { background: #555; }
+    </style>
+</head>
+<body>
+
+<nav>
+  <a href="#september">9月</a>
+  <a href="#october">10月</a>
+  <a href="#november">11月</a>
+  <a href="#december">12月</a>
+  <a href="#contact">お問い合わせ</a>
+</nav>
+
+<section id="september">
+  <h2>9月</h2>
+  <p>1日、2日進研模試　10日文化祭準備　11日、12日文化祭　30日中間テスト</p>
+</section>
+
+<section id="october">
+  <h2>10月</h2>
+  <p>1日、2日、3日中間テスト　9日、10日進研模試　14日PM芸術鑑賞（新市民会館）28日、29日進研模試</p>
+</section>
+
+<section id="november">
+  <h2>11月</h2>
+  <p>5日風紀検査</p>
+</section>
+
+<section id="december">
+  <h2>12月</h2>
+  <p>20日終業式</p>
+</section>
+
+<section id="contact">
+  <h2>お問い合わせ</h2>
+  <form action="https://formspree.io/f/mayvlqwb" method="POST">
+    <label for="name">お名前</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">メールアドレス</label>
+    <input type="email" id="email" name="_replyto" required>
+
+    <label for="message">メッセージ</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">送信</button>
+  </form>
+  <p style="text-align:center; font-size:0.9em;">※送信するとFormspree経由でメールが届きます</p>
+</section>
+
+</body>
+</html>
